@@ -24,4 +24,7 @@ v4.0.6時点では主に以下の機能があります。
 [Issuesタブ](https://github.com/NITKC22s/bot-main/issues)にて教えてもらえるとありがたいです。その際、再現のための手順も書いていただけると、対処が早くなります。
 
 ## こんな機能がほしい！
-Discord(@kokastar) やTwitter[@kokastar_kosen](https://twitter.com/kokastar_kosen)にDMを送るか、高専内のどこかにいる僕を捕まえて教えてください。どんどん検討していきます。
+Discord(@kokastar) やTwitter[@kokastar_kosen](https://twitter.com/kokastar_kosen)にDMを送るか、高専内のどこかにいる僕(kokastar)を捕まえて教えてください。どんどん検討していきます。
+
+## 開発に参加したい！
+大歓迎です。開発者に声をかけてください！
