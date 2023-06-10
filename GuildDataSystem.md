@@ -18,7 +18,7 @@ GuildDataSystemにデータを登録するには、自分でコマンドを実�
 > 管理者限定コマンドです。現在のGuildDataSystemに登録されているデータをすべて見ることができます。
 
 ### /config-reset
-> 管理者限定コマンドです。ttswtcherやautodashboardを含めたすべてのデータを削除して初期値に戻します。
+> 管理者限定コマンドです。/guilddateコマンドで設定できるすべての項目を初期値の空データに戻します。
 
 
 ## GuildDataSystemの内容
